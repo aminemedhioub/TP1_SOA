@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+    <xs:element name="Entreprise">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="projets">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="Projet" maxOccurs="unbounded">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="id" type="xs:int"/>
+                                        <xs:element name="nom" type="xs:string"/>
+                                        <xs:element name="chef" type="xs:string"/>
+                                        <xs:element name="budget" type="xs:float"/>
+                                    </xs:sequence>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+
+                <xs:element name="clients">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="Client" maxOccurs="unbounded">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="id" type="xs:int"/>
+                                        <xs:element name="nom" type="xs:string"/>
+                                        <xs:element name="contact" type="xs:string"/>
+                                        <xs:element name="adresse" type="xs:string"/>
+                                    </xs:sequence>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+
+                <xs:element name="employes">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="Employe" maxOccurs="unbounded">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="id" type="xs:string"/>
+                                        <xs:element name="nom" type="xs:string"/>
+                                        <xs:element name="poste" type="xs:string"/>
+                                        <xs:element name="salaire" type="xs:float"/>
+                                        <xs:element name="email" type="xs:string"/>
+                                        <xs:element name="telephone" type="xs:string"/>
+                                    </xs:sequence>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+
+                <xs:element name="fournisseurs">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="Fournisseur" maxOccurs="unbounded">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="id" type="xs:string"/>
+                                        <xs:element name="nom" type="xs:string"/>
+                                        <xs:element name="contact" type="xs:string"/>
+                                    </xs:sequence>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+</xs:schema>

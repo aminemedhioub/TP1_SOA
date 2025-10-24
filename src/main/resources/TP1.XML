@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Entreprise>
+    <projets>
+        <Projet>
+            <id>1</id>
+            <nom>Développement ERP</nom>
+            <chef>Ali Ben Salah</chef>
+            <budget>120000.50</budget>
+        </Projet>
+        <Projet>
+            <id>2</id>
+            <nom>Application Mobile</nom>
+            <chef>Fatma Trabelsi</chef>
+            <budget>80000.00</budget>
+        </Projet>
+    </projets>
+    <clients>
+        <Client>
+            <id>1</id>
+            <nom>ABC Industries</nom>
+            <contact>contact@abc.com</contact>
+            <adresse>Tunis</adresse>
+        </Client>
+        <Client>
+            <id>2</id>
+            <nom>TechVision</nom>
+            <contact>info@techvision.com</contact>
+            <adresse>Sfax</adresse>
+        </Client>
+    </clients>
+    <employes>
+        <Employe>
+            <id>1</id>
+            <nom>Mohamed Ali</nom>
+            <poste>Développeur</poste>
+            <salaire>2500.75</salaire>
+            <email>mohamed.ali@entreprise.com</email>
+            <telephone>98765432</telephone>
+        </Employe>
+        <Employe>
+            <id>2</id>
+            <nom>Sarra Ben Amor</nom>
+            <poste>Chef de projet</poste>
+            <salaire>3500.00</salaire>
+            <email>sarra.benamor@entreprise.com</email>
+            <telephone>95432178</telephone>
+        </Employe>
+    </employes>
+    <fournisseurs>
+        <Fournisseur>
+            <id>1</id>
+            <nom>InfoTech</nom>
+            <contact>contact@infotech.com</contact>
+        </Fournisseur>
+        <Fournisseur>
+            <id>2</id>
+            <nom>NetCom</nom>
+            <contact>support@netcom.com</contact>
+        </Fournisseur>
+    </fournisseurs>
+</Entreprise>
